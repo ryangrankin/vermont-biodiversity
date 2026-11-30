@@ -43,7 +43,7 @@ export const appInfo = {
 export const HOBBIES = {
   exploring: "Exploring nature (hiking, walking, skiing, snowshoeing)",
   gardening: "Gardening",
-  outdoorCare: "Caring for my outdoor space (lawn, fields, woods and streams)",
+  outdoorCare: "Caring for my indoor or outdoor space (lawn, fields, woods, homes, barnes and streams)",
   birdwatching: "Bird watching and feeding birds",
   volunteering: "Volunteering",
 } as const;
@@ -161,7 +161,7 @@ export const recommendations = [
     // STUDENTS: Which survey interests match this tip?
     // Use the same words as the survey answer choices.
     interests: [
-      "Interest1",
+      "outdoorCare",
       "interest2",
       "interest3",
     ],
@@ -208,7 +208,7 @@ export const recommendations = [
     // STUDENTS: Which survey interests match this tip?
     // Use the same words as the survey answer choices.
     interests: [
-      "interest1",
+      "outdoorCare",
       "interest2",
       "interest3",
     ],
@@ -254,9 +254,12 @@ export const recommendations = [
     // STUDENTS: Which survey interests match this tip?
     // Use the same words as the survey answer choices.
     interests: [
-      "interest1",
-      "interest2",
-      "interest3",
+      "outdoorCare",
+      "exploring",
+      "volunteering",
+      "birdwatching",
+      "gardening",
+              
     ],
 
     // STUDENTS: Does the user need a lawn?
