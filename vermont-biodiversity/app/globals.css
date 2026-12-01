@@ -1846,3 +1846,43 @@ main.container.login-background {
   color: #234d32 !important;
   text-shadow: none !important;
 }
+
+.recommendations-page .recommendations-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 16px;
+  margin: 8px 0 16px;
+  background: #e1ede1;
+  border-radius: 8px;
+}
+
+.recommendations-page .recommendations-header h1 {
+  font-size: 1.4rem !important;
+  color: #234d32 !important;
+  margin: 0 !important;
+  text-shadow: none !important;
+}
+
+.recommendations-page .recommendations-completed {
+  font-size: 0.85rem !important;
+  color: #234d32 !important;
+  margin: 4px 0 0 !important;
+  text-shadow: none !important;
+}
+
+.recommendations-page .recommendations-header .secondary-button {
+  width: auto;
+  min-height: 0;
+  padding: 8px 12px;
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.recommendations-page > .back-link {
+  font-size: 0.85rem;
+  padding: 6px 12px;
+  margin-bottom: 4px;
+}

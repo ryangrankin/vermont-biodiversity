@@ -530,38 +530,33 @@ async function undoProgress(id: string) {
 
   if (!loaded) {
     return (
-      <main className="container dashboard-background">
+      <main className="container dashboard-background recommendations-page">
         <p>Loading...</p>
       </main>
     );
   }
 
   return (
-    <main className="container dashboard-background">
+    <main className="container dashboard-background recommendations-page">
   <Link href="/dashboard" className="back-link">
     ← Back to Dashboard
   </Link>
 
-  <section className="dashboard-header">
-        <h1>Your Recommendations</h1>
-        <div className="progress-counter">
-          <strong>{completedHistory.length}</strong>
-          <span>Completed</span>
-        </div>
+  <section className="recommendations-header">
+  <div>
+    <h1>Your Recommendations</h1>
+    <p className="recommendations-completed">
+      ✓ {progressLoading ? "..." : progressError ? "—" : completedHistory.length}{" "}
+      recommendations completed
+    </p>
+  </div>
 
-        {dashboardContent.welcome && (
-          <p>{dashboardContent.welcome}</p>
-        )}
+  <Link href="/survey" className="secondary-button">
+    Edit Survey Answers
+  </Link>
+</section>
 
-        <Link
-          href="/survey"
-          className="secondary-button"
-        >
-          Edit My Survey Answers
-        </Link>
-      </section>
-
-      <section className="section dashboard-recommendations">
+      <section className="section">
         <h2>Your Recommendations</h2>
 
         {loadingCommunity && (
