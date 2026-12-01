@@ -92,7 +92,7 @@ export async function POST(request: NextRequest) {
       }
     }
 
-    // Save idea for LEGO Club review
+    // submit idea for admin review
     const { error } = await supabaseAdmin
       .from("recommendation_ideas")
       .insert({

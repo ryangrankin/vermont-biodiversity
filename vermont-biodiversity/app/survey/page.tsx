@@ -112,7 +112,7 @@ useEffect(() => {
     !Array.isArray(answers.interests) ||
     answers.interests.length === 0
   ) {
-    alert("Please select at least one outdoor hobby to see your recommendations.");
+    alert("Please select at least one outdoor hobby to see your biodiversity recommendations.");
     return;
   }
 
@@ -139,7 +139,7 @@ useEffect(() => {
         ← Back to Home
       </Link>
 
-      <h1>Personalization Survey</h1>
+      <h1>Personalized Recommendation Survey</h1>
 
       <p>
         {surveyContent.introduction ||
