@@ -111,10 +111,11 @@ export const photoCredits = {
   ),
 
   amphibians: credit(
-    "Blue-spotted salamander (Ambystoma laterale)",
-    "Greg Schechter",
-    "CC BY 2.0"
-  ),
+  "Yellow-spotted Salamander",
+  "Vermont Ed 802",
+  "CC BY-NC-SA 2.0",
+  "https://www.flickr.com/photos/69509450@N00/32174074137"
+),
 
   fish: credit(
     "cascade locks sturgeon underwater",
@@ -161,10 +162,11 @@ export const photoCredits = {
   ),
 
   spottedSalamander: credit(
-    "Blue Spotted Salamander (Ambystoma laterale)",
-    "2ndPeter",
-    "CC BY 2.0"
-  ),
+  "Yellow-spotted Salamander",
+  "Vermont Ed 802",
+  "CC BY-NC-SA 2.0",
+  "https://www.flickr.com/photos/69509450@N00/32174074137"
+),
 
   americanGoldfinch: credit(
     "American Goldfinch",
@@ -226,7 +228,7 @@ const imageIds = {
   blackBear: "3ddffd7e-513c-4b13-9644-9fc4052f435d",
   littleBrownBat: "06dc61d8-d63f-4b8c-9d55-2da7714e3647",
   easternRibbonsnake: "f32cd5c1-74a9-40ed-a91a-8f120b95a5eb",
-  spottedSalamander: "71350cf8-65fb-4a03-8613-f3f233c07905",
+  spottedSalamander: "0ff320f8-61d3-4903-bf10-420c5c016555",
   americanGoldfinch: "6c2ca356-834f-427f-b838-47fa1d7d917a",
   bumblebee: "e76112d0-01e6-4685-8bd0-5039db88d3da",
   americanChestnut: "835843fb-71d9-40d4-b72e-dce6a9bab96b",

@@ -1779,3 +1779,70 @@ main.container.login-background {
   color: white;
   text-shadow: 0 1px 4px black;
 }
+
+.dashboard-recommendations .info-card {
+  background: #ffffff;
+  text-align: center;
+  padding: 24px;
+  border-radius: 16px;
+}
+
+.dashboard-recommendations .progress-counter {
+  background: #edf4e9;
+  color: #234d32;
+  margin: 0 auto 18px;
+  padding: 16px 24px;
+  width: fit-content;
+  border-radius: 12px;
+}
+
+.dashboard-recommendations .progress-counter strong {
+  color: #234d32;
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-shadow: none;
+}
+
+.dashboard-recommendations .progress-counter span {
+  color: #234d32;
+  font-size: 1rem;
+  font-weight: 600;
+  text-shadow: none;
+}
+
+.dashboard-recommendations .secondary-button {
+  display: inline-block;
+  background: #285c38;
+  color: #ffffff;
+  padding: 14px 24px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  text-decoration: none;
+  text-shadow: none;
+}
+
+.dashboard-recommendations .secondary-button:hover {
+  background: #1b4027;
+}
+
+.dashboard-background .progress-counter {
+  background: #e6f1e5;
+  color: #234d32 !important;
+}
+
+.dashboard-background .progress-counter strong {
+  color: #234d32 !important;
+  text-shadow: none !important;
+}
+
+.dashboard-background .progress-counter span {
+  color: #234d32 !important;
+  text-shadow: none !important;
+}
+
+.dashboard-background .dashboard-header h1,
+.dashboard-background .dashboard-header p {
+  color: #234d32 !important;
+  text-shadow: none !important;
+}

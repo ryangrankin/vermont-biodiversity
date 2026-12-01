@@ -803,7 +803,7 @@ learnMoreLinks: [
     learnMoreLinks: [
     {
     type: "plant",
-    id: "heart leaved aster",
+    id: "heart-leaved-aster",
     label: "Learn more about Heart-Leaved Asters",
     }, 
     ],
@@ -1058,7 +1058,7 @@ export const individualAnimals = [
     },
   ],
 
-    image: "https://live.staticflickr.com/1938/44133419344_6f2f38946f_b.jpg",
+    image: "/images/backgrounds/amphibians-salamander.jpg",
   },
   {
     id: "american-goldfinch",
@@ -1431,7 +1431,7 @@ export const individualPlants = [
     image: "https://live.staticflickr.com/2480/4023974016_fa9bf8afd0_b.jpg",
   },
   {
-    id: "heart leaved aster",
+    id: "heart-leaved-aster",
     category: "pollinators",
     name: "Heart-Leaved Aster",
     description: "This plant grows up to 4 feet tall with hundreds of small light blue flowers. Unlike many other native flowering plants, this plant grows well in shady deciduous forests.",
