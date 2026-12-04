@@ -9,6 +9,7 @@ const categoryPaths = [
   "pollinators",
   "helpful",
   "trees",
+  "fungi",
 ];
 
 
@@ -19,10 +20,10 @@ export default function PlantsPage() {
         ← Back to Dashboard
       </Link>
 
-      <h1>Plants & Gardens</h1>
+      <h1>Plants &amp; Fungi</h1>
 
       <p>
-        Explore the different plant and garden categories
+        Explore Vermont's native plants, trees, and fungi
         chosen by the LEGO Club.
       </p>
 

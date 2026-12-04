@@ -32,6 +32,13 @@ function credit(
 
 export const photoCredits = {
   // PAGE BACKGROUNDS
+      fungi: credit(
+    "Tiny Orange Mushrooms",
+    "John Christopher",
+    "CC BY-SA 2.0",
+    "https://www.flickr.com/photos/67382043@N06/6160342923"
+  ),
+
 
   trees: credit(
     "Vermont Tree",
@@ -220,7 +227,7 @@ const imageIds = {
   animals: "d7a3cc06-4a34-4c8f-876e-1caf17535467",
   mammals: "560fbd62-684d-4c9a-a363-c58cb4bef87f",
   insects: "b0ddd303-71b7-4928-bc48-d042bb59900b",
-  amphibians: "b85e4031-2a06-4748-a9ed-1af4134655c6",
+  amphibians: "0ff320f8-61d3-4903-bf10-420c5c016555",
   fish: "dc47cb5f-5cb8-434f-9fd8-f846e0044fc4",
   reptiles: "255d8dbb-d22c-4671-8871-e6bbe2a95b4d",
   birds: "e9ca5c88-ba4b-44d1-8888-f904f9fdbc66",

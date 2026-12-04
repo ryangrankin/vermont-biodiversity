@@ -16,6 +16,7 @@ const categoryPaths = [
   "pollinators",
   "helpful",
   "trees",
+  "fungi",
 ];
 
 
@@ -108,20 +109,34 @@ export default async function PlantCategoryPage({
     plant.id.trim() !== ""
 );
 
-  // Preserve the existing category backgrounds.
   const backgroundClasses: Record<string, string> = {
-    trees: "trees-background",
-    pollinators: "pollinators-background",
-    helpful: "helpful-background",
-  };
+  trees: "trees-background",
+  pollinators: "pollinators-background",
+  helpful: "helpful-background",
+  fungi: "fungi-background",
+};
 
   const backgroundClass =
     backgroundClasses[category] ?? "";
 
   return (
-    <main className={`container ${backgroundClass}`}>
+    <main
+  className={`container ${backgroundClass}`}
+  style={
+    category === "fungi"
+      ? {
+          backgroundImage:
+            'linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.25)), url("/images/mushrooms.jpg")',
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+          minHeight: "100vh",
+        }
+      : undefined
+  }
+>
       <Link href="/plants" className="back-link">
-        ← Back to Plants &amp; Gardens
+        ← Back to Plants &amp; Fungi
       </Link>
 
       <h1>{plantCategory.title}</h1>
@@ -134,12 +149,13 @@ export default async function PlantCategoryPage({
 
       {/* EXPLORE PLANTS */}
       <section style={{ marginTop: "40px" }}>
-        <h2>Explore Plants</h2>
+        <h2>{category === "fungi" ? "Explore Fungi" : "Explore Plants"}</h2>
 
         {categoryPlants.length === 0 ? (
           <div className="empty-state">
             <p>
-              The LEGO Club is still researching plants
+              The LEGO Club is still researching{" "}
+              {category === "fungi" ? "fungi" : "plants"}{" "}
               for this category. Check back soon!
             </p>
           </div>
@@ -225,7 +241,9 @@ export default async function PlantCategoryPage({
           </div>
         )}
       </section>
-    <PhotoCredit {...photoCredits[category as keyof typeof photoCredits]} />
+      {photoCredits[category as keyof typeof photoCredits] && (
+  <PhotoCredit {...photoCredits[category as keyof typeof photoCredits]} />
+)}
     </main>
   );
 }

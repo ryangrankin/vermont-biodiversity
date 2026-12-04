@@ -65,7 +65,7 @@ export const dashboardContent = {
   // Description inside the Animals card
   animalsDescription: "",
 
-  // Description inside the Plants & Gardens card
+  // Description inside the Plants & Fungi card
   plantsDescription: "",
 
   // Description inside the Wildlife Cam card
@@ -1163,7 +1163,7 @@ sources: [
 // SECTION 5: Native Plants for Gardens
 // ============================================================
 //
-// STUDENTS: This section is for your Plants & Gardens page!
+// STUDENTS: This section is for your Plants & Fungi page!
 //
 // HOW TO FILL THIS OUT:
 // 1. Find the words "REPLACE THIS TEXT".
@@ -1232,6 +1232,23 @@ export const plantCategories = [
     // QUESTION 2:
     // What can people do to help biodiversity?
     // WRITE YOUR ANSWER BELOW:
+    conservationTip: "",
+  },
+
+    // ==========================================================
+  // CATEGORY 4: FUNGI
+  // ==========================================================
+
+  {
+    // STUDENTS: You can rename this category.
+    title: "Fungi",
+
+    // QUESTION 1:
+    // What should visitors know about this category?
+    description: "Explore the fungi found in Vermont and learn how they support healthy ecosystems and biodiversity.",
+
+    // QUESTION 2:
+    // What can people do to help biodiversity?
     conservationTip: "",
   },
 
@@ -1333,7 +1350,7 @@ INDIVIDUAL PLANTS
 STUDENT INSTRUCTIONS:
 
 Add plants that you want to feature in
-each Plants & Gardens category.
+each Plants & Fungi category.
 
 For each plant, fill in:
 - Name
@@ -1341,20 +1358,61 @@ For each plant, fill in:
 - Why it matters
 - Conservation tip
 - Research source
-
-// VALID PLANT CATEGORY IDs:
+// VALID PLANT AND FUNGI CATEGORY IDs:
 // "pollinators" = Native Plants for Gardens
 // "helpful" = Native Wild Plants
 // "trees" = Native Trees
+// "fungi" = Fungi
 //
 // STUDENTS: Use these exact category IDs when adding
-// a new plant so it appears on the correct page.
-
+// a new plant or fungus so it appears on the correct page.
 Ask the developer for help adding more
 entries or uploading photographs.
 */
 
 export const individualPlants = [
+    // ==========================================================
+  // FUNGI ENTRY 1
+  // ==========================================================
+
+  {
+    // STUDENTS: Give your fungus a unique ID.
+    // Use lowercase letters and hyphens instead of spaces.
+    id: "fungus-1",
+
+    // Do not change this category.
+    category: "fungi",
+
+    // QUESTION 1: What is the name of this fungus?
+    name: "",
+
+    // QUESTION 2: What should visitors know about this fungus?
+    description: "",
+
+    // QUESTION 3: Why is this fungus important to biodiversity?
+    importance: "",
+
+    // QUESTION 4: What can people do to protect this fungus?
+    conservationTip: "",
+
+    source: "",
+
+    // Add your research sources below.
+    sources: [
+      {
+        name: "",
+        url: "",
+      },
+      {
+        name: "",
+        url: "",
+      },
+    ],
+
+    // Add your photograph here.
+    image: "",
+  },
+  
   {
     id: "goldenrod",
     category: "helpful",

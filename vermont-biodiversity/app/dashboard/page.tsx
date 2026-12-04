@@ -586,7 +586,7 @@ async function undoProgress(id: string) {
           </div>
 
           <div className="info-card">
-            <h3>Plants &amp; Gardens</h3>
+            <h3>Plants &amp; Fungi</h3>
 
             {dashboardContent.plantsDescription && (
               <p>
@@ -598,7 +598,7 @@ async function undoProgress(id: string) {
               href="/plants"
               className="secondary-button"
             >
-              Explore Plants &amp; Gardens →
+              Explore Plants &amp; Fungi →
             </Link>
           </div>
 

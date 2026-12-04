@@ -894,7 +894,7 @@ main.container.dashboard-background {
   text-shadow: 0 2px 6px rgba(10, 40, 20, 0.85);
 }
 
-/* Back to Plants & Gardens */
+/* Back to Plants & Fungi */
 .trees-background > .back-link {
   color: #ffffff !important;
   font-weight: 700;
@@ -913,6 +913,20 @@ main.container.pollinators-background {
     ),
     url("/images/pollinator-garden.jpg");
 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+main.container.fungi-background {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.15),
+      rgba(0, 0, 0, 0.25)
+    ),
+    url("/images/mushrooms.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -975,7 +989,7 @@ main.container.helpful-background {
 
 
 /* ==========================================
-   PLANTS & GARDENS - WILDFLOWER BACKGROUND
+   PLANTS & FUNGI - WILDFLOWER BACKGROUND
    ========================================== */
 
 main.container.plants-background {
@@ -1040,7 +1054,7 @@ main.container.plants-background {
 }
 
 
-/* PLANTS & GARDENS - WILDFLOWER BACKGROUND */
+/* PLANTS & FUNGI - WILDFLOWER BACKGROUND */
 
 main.container.plants-background {
   min-height: 100vh;
@@ -1885,4 +1899,51 @@ main.container.login-background {
   font-size: 0.85rem;
   padding: 6px 12px;
   margin-bottom: 4px;
+}
+
+/* ==========================================
+   FUNGI BACKGROUND
+   ========================================== */
+
+main.container.fungi-background {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.15),
+      rgba(0, 0, 0, 0.25)
+    ),
+    url("/images/mushrooms.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.fungi-background .info-card,
+.fungi-background .empty-state {
+  background: rgba(255, 255, 255, 0.65) !important;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 14px;
+}
+
+.fungi-background > h1,
+.fungi-background > section > h2 {
+  color: white !important;
+  font-weight: 800;
+  text-shadow: 0 2px 6px rgba(10, 40, 20, 0.85);
+}
+
+.fungi-background > .back-link {
+  color: white !important;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(10, 40, 20, 0.5);
+}
+
+@media (max-width: 768px) {
+  main.container.fungi-background {
+    background-attachment: scroll;
+  }
 }
