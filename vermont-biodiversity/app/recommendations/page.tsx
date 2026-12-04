@@ -476,7 +476,7 @@ async function restoreRecommendation(id: string) {
 
   if (error) {
     setProgressError(
-      `Unable to restore recommendation: ${error.message}`
+      `Unable to move recommendation back: ${error.message}`
     );
   } else {
     setProgress((previous) =>
@@ -763,7 +763,7 @@ async function undoProgress(id: string) {
       !userId || savingId !== null ? 0.5 : 1,
   }}
 >
-  {savingId === tip.id ? "Saving..." : "Ignore"}
+  {savingId === tip.id ? "Saving..." : "Save for Later"}
 </button>
 
                   </div>
@@ -839,7 +839,7 @@ async function undoProgress(id: string) {
                           month: "short",
                           day: "numeric",
                         })}`
-                      : "Ignored"}
+                      : "Saved for Later"}
                   </span>
                 </div>
 
@@ -853,10 +853,10 @@ async function undoProgress(id: string) {
                     }
                   >
                     {savingId === item.recommendation_id
-                      ? "Restoring..."
+                      ? "Moving..."
                       : isCompleted
                         ? "Undo"
-                        : "Restore"}
+                        : "Move Back"}
                   </button>
                 )}
               </div>
@@ -865,7 +865,7 @@ async function undoProgress(id: string) {
       </div>
     ) : (
       <p className="progress-empty">
-        No activity yet. Complete or ignore a recommendation
+        No activity yet. Complete or save a recommendation for later
         to see it here!
       </p>
     )}
@@ -876,14 +876,14 @@ async function undoProgress(id: string) {
 
 
 <section className="section">
-  <h2>Ignored Recommendations</h2>
+  <h2>Saved for Later</h2>
 
   {progress.filter(
     (item) =>
       item.status === "removed" &&
       item.activity_year === currentYear
   ).length === 0 ? (
-    <p>No ignored recommendations.</p>
+    <p>No recommendations saved for later.</p>
   ) : (
     <div className="card-grid">
       {progress
@@ -919,8 +919,8 @@ async function undoProgress(id: string) {
                 }
               >
                 {savingId === item.recommendation_id
-                  ? "Restoring..."
-                  : "Restore Recommendation"}
+                  ? "Moving..."
+                  : "Move Back to Recommendations"}
               </button>
             </article>
           );

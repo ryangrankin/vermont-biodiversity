@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 import SightingPhoto from "./SightingPhoto";
+import RecommendationStats from "@/app/components/RecommendationStats";
 
 
 type Sighting = {
@@ -786,6 +787,8 @@ body: JSON.stringify({
           ideas submitted by visitors.
         </p>
       </header>
+      
+      <RecommendationStats />
 
       {/* ======================================================
           WILDLIFE SIGHTINGS MANAGEMENT
