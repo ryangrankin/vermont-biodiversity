@@ -671,7 +671,7 @@ learnMoreLinks: [
     learnMoreLinks: [
     {
     type: "plant",
-    id: "american chestnut",
+    id: "american-chestnut",
     label: "Learn more about American Chestnuts",
     }, 
     ],
@@ -698,7 +698,7 @@ learnMoreLinks: [
     learnMoreLinks: [
     {
     type: "plant",
-    id: "american chestnut",
+    id: "american-chestnut",
     label: "Learn more about American Chestnuts",
     }, 
     ],
@@ -1483,7 +1483,7 @@ export const individualPlants = [
     image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Common_milkweed-tracy.jpg",
   },
   {
-    id: "american chestnut",
+    id: "american-chestnut",
     category: "trees",
     name: "American Chestnut",
     description: "A healthy American Chestnut tree provides many nuts each year that are an important food source for wildlife. There used to be 4 billion chestnut trees in the Eastern United States. The chestnut tree blight has been killing chestnut trees. Now there are not many of these trees left in Vermont.",
