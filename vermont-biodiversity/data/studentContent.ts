@@ -1005,6 +1005,35 @@ export const individualAnimals = [
   ],
 
     image: "https://live.staticflickr.com/5150/5600306085_1ab63ab84c_b.jpg",
+  },      
+          
+  {
+    id: "fisher",
+    category: "mammals",
+    name: "Fisher Cat",
+    description: "The fisher cat is small, fluffy, black and weasel like.  They are vicious and carnivores.  It is part of the weasel family and not a cat. Early European settlers called it a wejack. It lives in the forest and makes dens in tree cavities. They have kits in March that are blind and almost furless. They can live as long as 10 years.",
+    importance: "",
+    conservationTip: "",
+    
+  // STUDENTS: Add the names and website links for your sources.
+  // "name" is what visitors click on.
+  // "url" is the website they will visit.
+  // Leave blank until you have researched your sources.
+
+  source: "",
+
+  sources: [
+    {
+      name: "Vermont Fish & Wildlife Fisher Cat",
+      url: "https://www.vtfishandwildlife.com/learn-more/vermont-critters/mammals/fisher",
+    },
+    {
+      name: "",
+      url: "",
+    },
+  ],
+
+    image: "https://live.staticflickr.com/7168/6601249327_bc2cabe779_b.jpg",
   },
   {
     id: "sturgeon",
@@ -1034,6 +1063,7 @@ export const individualAnimals = [
 
     image: "",
   },
+          
   {
     id: "eastern ribbonsnake",
     category: "reptiles",
