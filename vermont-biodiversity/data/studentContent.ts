@@ -223,7 +223,7 @@ export const recommendations = [
 
     // STUDENTS: Which months should this tip appear?
     // January = 1, February = 2 ... December = 12
-    months: [4, 9, 11, 12] as number[],
+    months: [4, 9,] as number[],
 
     // STUDENTS: Where did you find this information?
     source: "https://www.vtfishandwildlife.com/learn-more/vermont-critters/mammals/little-brown-bat https://vtdigger.org/2026/10/20/vermont-experts-say-bats-need-our-help-how-do-we-get-over-our-fear-of-them/https://www.sevendaysvt.com/arts-culture/work-barry-and-maureen-genzlinger-rescue-bats-10444077/",
@@ -272,7 +272,7 @@ export const recommendations = [
 
     // STUDENTS: Which months should this tip appear?
     // January = 1, February = 2 ... December = 12
-    months: [1, 2, 3, 4, 11, 12,] as number[],
+    months: [1, 2, 3, 4,] as number[],
 
     // STUDENTS: Where did you find this information?
     source: "replace this text with your source url",
@@ -317,7 +317,7 @@ export const recommendations = [
 
     // STUDENTS: Which months should this tip appear?
     // January = 1, February = 2 ... December = 12
-    months: [3, 4, 5, 10, 11, 12,] as number[],
+    months: [3, 4, 5, 10,] as number[],
 
     // STUDENTS: Where did you find this information?
     source: "replace this text with your source url",
@@ -361,7 +361,7 @@ export const recommendations = [
 
     // STUDENTS: Which months should this tip appear?
     // January = 1, February = 2 ... December = 12
-    months: [3, 4, 5, 11, 12] as number[],
+    months: [3, 4, 5,] as number[],
 
     // STUDENTS: Where did you find this information?
     source: "replace this text with your source url",
@@ -406,7 +406,7 @@ export const recommendations = [
 
     // STUDENTS: Which months should this tip appear?
     // January = 1, February = 2 ... December = 12
-    months: [7, 8, 11, 12,] as number[],
+    months: [7, 8, 12,] as number[],
 
     // STUDENTS: Where did you find this information?
     source: "replace this text with your source url",
@@ -451,7 +451,7 @@ export const recommendations = [
 
     // STUDENTS: Which months should this tip appear?
     // January = 1, February = 2 ... December = 12
-    months: [10, 11, 12] as number[],
+    months: [9, 10,] as number[],
 
     // STUDENTS: Where did you find this information?
     source: "replace this text with your source url",
@@ -528,7 +528,7 @@ learnMoreLinks: [
     ],
     requiresLawn: false,
     requiresGarden: false,
-    months: [11, 12,] as number[],
+    months: [6, 7, 8, 9,] as number[],
     source: "",
     sources: [
       { name: "", url: "" },
@@ -555,7 +555,7 @@ learnMoreLinks: [
     ],
     requiresLawn: true,
     requiresGarden: false,
-    months: [5, 6, 7, 8, 9, 11, 12,] as number[],
+    months: [5, 6, 7, 8, 9,] as number[],
     source: "",
     sources: [
       { name: "", url: "" },
@@ -582,7 +582,7 @@ learnMoreLinks: [
     ],
     requiresLawn: true,
     requiresGarden: false,
-    months: [5, 6, 7, 8, 9, 10, 11, 12,] as number[],
+    months: [5, 6, 7, 8, 9,] as number[],
     source: "",
     sources: [
       { name: "", url: "" },
@@ -609,7 +609,7 @@ learnMoreLinks: [
     ],
     requiresLawn: false,
     requiresGarden: true,
-    months: [6, 7, 8, 11, 12,] as number[],
+    months: [6, 7, 8,] as number[],
     source: "",
     sources: [
       { name: "", url: "" },
@@ -636,7 +636,7 @@ learnMoreLinks: [
     ],
     requiresLawn: false,
     requiresGarden: false,
-    months: [11, 12, 1, 2, 3, 4, 5, 6, 7, 8,] as number[],
+    months: [1, 2, 3, 4, 10, 11, 12,] as number[],
     source: "",
     sources: [
       { name: "", url: "" },
@@ -663,7 +663,7 @@ learnMoreLinks: [
     ],
     requiresLawn: false,
     requiresGarden: false,
-    months: [3, 4, 11, 12,] as number[],
+    months: [3, 4,] as number[],
     source: "",
     sources: [
       { name: "", url: "" },
@@ -690,7 +690,7 @@ learnMoreLinks: [
     ],
     requiresLawn: false,
     requiresGarden: false,
-    months: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12,] as number[],
+    months: [3, 4, 5, 6, 7, 8, 9, 10,] as number[],
     source: "",
     sources: [
       { name: "", url: "" },
@@ -717,7 +717,7 @@ learnMoreLinks: [
     ],
     requiresLawn: false,
     requiresGarden: false,
-    months: [11, 12, 5, 6, 7, 8, 9, 10,] as number[],
+    months: [5, 6, 7, 8, 9, 10,] as number[],
     source: "",
     sources: [
       { name: "", url: "" },
@@ -744,7 +744,7 @@ learnMoreLinks: [
     ],
     requiresLawn: false,
     requiresGarden: false,
-    months: [11, 12, 5, 6, 7, 8, 9,] as number[],
+    months: [5, 6, 7, 8, 9,] as number[],
     source: "",
     sources: [
       { name: "", url: "" },
@@ -771,7 +771,7 @@ learnMoreLinks: [
     ],
     requiresLawn: false,
     requiresGarden: false,
-    months: [11, 12, 3, 4,] as number[],
+    months: [3, 4,] as number[],
     source: "",
     sources: [
       { name: "", url: "" },
@@ -798,7 +798,7 @@ learnMoreLinks: [
     ],
     requiresLawn: false,
     requiresGarden: false,
-    months: [11, 12, 4, 5, 10,] as number[],
+    months: [4, 5, 10,] as number[],
     source: "",
     sources: [
       { name: "", url: "" },
@@ -825,7 +825,7 @@ learnMoreLinks: [
     ],
     requiresLawn: false,
     requiresGarden: false,
-    months: [11, 12, 5, 6, 7, 8, 9,] as number[],
+    months: [5, 6, 7, 8, 9,] as number[],
     source: "",
     sources: [
       { name: "", url: "" },
