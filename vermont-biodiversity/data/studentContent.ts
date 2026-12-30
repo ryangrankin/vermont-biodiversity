@@ -181,6 +181,8 @@ export const recommendations = [
     // STUDENTS: Where did you find this information?
     source: "https://www.vermontbatcenter.org/",
 
+    // STUDENTS: Where did you find this information?
+    source: "https://vtdigger.org/2026/10/20/vermont-experts-say-bats-need-our-help-how-do-we-get-over-our-fear-of-them/",
 
   // STUDENTS: Link this recommendation to an animal or plant.
 
