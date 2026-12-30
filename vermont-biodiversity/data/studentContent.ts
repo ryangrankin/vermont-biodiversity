@@ -43,7 +43,7 @@ export const appInfo = {
 export const HOBBIES = {
   exploring: "Exploring nature (hiking, walking, skiing, snowshoeing)",
   gardening: "Gardening",
-  outdoorCare: "Caring for my indoor or outdoor space (lawn, fields, woods, homes, barnes and streams)",
+  outdoorCare: "Caring for my indoor or outdoor space (lawn, fields, woods, home, barn and streams)",
   birdwatching: "Bird watching and feeding birds",
   volunteering: "Volunteering",
 } as const;
@@ -106,7 +106,7 @@ export const surveyContent = {
 export const surveyQuestions = [
   {
     id: "interests",
-    question: "What outdoor hobbies do you have?",
+    question: "What hobbies do you have?",
     options: [
       HOBBIES.exploring,
       HOBBIES.gardening,
