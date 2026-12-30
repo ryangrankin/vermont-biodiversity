@@ -179,11 +179,9 @@ export const recommendations = [
     months: [1, 11, 12] as number[],
 
     // STUDENTS: Where did you find this information?
-    source: "https://www.vermontbatcenter.org/",
+    source: "https://www.vermontbatcenter.org/ https://vtdigger.org/2026/10/20/vermont-experts-say-bats-need-our-help-how-do-we-get-over-our-fear-of-them/",
 
-    // STUDENTS: Where did you find this information?
-    source: "https://vtdigger.org/2026/10/20/vermont-experts-say-bats-need-our-help-how-do-we-get-over-our-fear-of-them/",
-
+  
   // STUDENTS: Link this recommendation to an animal or plant.
 
   learnMore: {
